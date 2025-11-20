@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: stack-pr
-  version: 0.1.4
+  version: "0.1.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/stack_pr-${{ version }}.tar.gz
-  sha256: 9a3d16be1274b0972a0ac45914a0a11228cfe8ea6886452319cb9ca76ef687b2
+  sha256: f31fbfbd0b8f0cc1addb5ca8fd3944a15980f1f25ad7e0c488fbbe1131af6015
 
 build:
   number: 0
